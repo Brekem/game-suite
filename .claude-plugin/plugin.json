@@ -1,0 +1,8 @@
+{
+  "name": "game-suite",
+  "version": "1.0.0",
+  "description": "Thirty skills that take a game from request to finished version, plus one that makes them work as a team: AAA quality bar, Handcrafted care against the generic look, and critical thinking that decides, checks and knows when to stop.",
+  "author": { "name": "Brekem" },
+  "license": "MIT",
+  "keywords": ["gamedev", "game-design", "aaa", "game-feel", "performance", "art-direction", "critical-thinking", "unreal", "unity", "godot"]
+}

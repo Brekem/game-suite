@@ -1,0 +1,7 @@
+{
+  "name": "game-suite",
+  "owner": { "name": "Brekem" },
+  "plugins": [
+    { "name": "game-suite", "source": "./", "description": "AAA, Handcrafted, Pensamiento Critico and Razonable working as one team." }
+  ]
+}
